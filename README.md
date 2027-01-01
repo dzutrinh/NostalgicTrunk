@@ -209,11 +209,6 @@ that folder reads them.
 
 [Download SETUP.zip](UTILITIES/SETUP/SETUP.zip) · [All screenshots](UTILITIES/SETUP/SCREENS)
 
-## How the folders are laid out
-
-Each program has its own folder under `GAMES`, `APPS` or `UTILITIES`, with a zip (the program and its
-resource pack, `.PCK`, where it has one) and a `SCREENS` folder.
-
 ## Licence
 
 [MIT](LICENSE).
