@@ -16,7 +16,7 @@ Games, apps and utilities for MS-DOS, all built on **MOSAIC**, a game engine and
 | [Jewels](#jewels) | Game | 2.5 | Swap neighbouring gems to line up three or more. | [JEWELS.zip](GAMES/JEWELS/JEWELS.zip) (2.4 MB) |
 | [Rollaway](#rollaway) | Game | 1.1 | Roll a marble over twelve islands in the sky, in real-time 3D. | [ROLLAWAY.zip](GAMES/ROLLAWAY/ROLLAWAY.zip) (2.4 MB) |
 | [Tetris](#tetris) | Game | 1.13 | Falling pieces, modern rules and a sky that changes as you go. | [TETRIS.zip](GAMES/TETRIS/TETRIS.zip) (2.1 MB) |
-| [Wound Up](#wound-up) | Game | 1.1 | A girl is locked in a toy shop after closing, and somebody in there is awake. | [WOUNDUP.zip](GAMES/WOUNDUP/WOUNDUP.zip) (5.3 MB) |
+| [Wound Up](#wound-up) | Game | 1.1 | A girl is locked in a toy shop after closing, and somebody in there is awake. | [WOUNDUP.zip](GAMES/WOUNDUP/WOUNDUP.zip) (5.5 MB) |
 | [JukeBox](#jukebox) | App | 3.8 | A music player whose songs move one of 28 visualizers, with the controls on liquid glass. | [JUKEBOX.zip](APPS/JukeBox/JUKEBOX.zip) (13.6 MB) |
 | [Setup](#setup) | Utility | 1.14 | Sets up sound, joystick and video for the programs in this trunk. | [SETUP.zip](UTILITIES/SETUP/SETUP.zip) (0.2 MB) |
 
@@ -160,6 +160,7 @@ A girl is locked in a toy shop after closing, and somebody in there is awake.
 - A stealth adventure: five painted rooms, 3D figures, real shadows
 - Point and click, keyboard or joystick
 - 8-bit or 15-bit colour
+- Full walkthrough with pictures in the zip (`WALKTHRU.MD`, spoilers!)
 
 **Needs:** 486 with FPU, VGA, 8 MB (a Pentium is best).
 
